@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632966901992",
+    "project_id": "pfaproject-a32f5",
+    "storage_bucket": "pfaproject-a32f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632966901992:android:27607ca8e1e97f25e2995d",
+        "android_client_info": {
+          "package_name": "com.example.pfaproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLyVlfkafGe_w-hTG84YMt7-hU_DmaauE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
